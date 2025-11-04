@@ -1,0 +1,13 @@
+{
+  "position": 0,
+  "entry_price": null,
+  "entry_time": null,
+  "entry_index_ts": null,
+  "stop_loss": null,
+  "take_profit": null,
+  "bars_held": 0,
+  "last_candle_ts": 1755824400000,
+  "cumulative_pnl_pct": -5.763882477138749,
+  "cumulative_pnl_krw": 0.0,
+  "last_balance": 0.0
+}

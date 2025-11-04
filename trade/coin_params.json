@@ -1,0 +1,5 @@
+{
+  "KRW-WAVES": { "ema_long_span": 60, "score_threshold": 4, "min_hold_period": 4, "position_size": 0.4, "stop_loss_atr_mult": 2.5, "take_profit_atr_mult": 3.0 },
+  "KRW-CYBER": { "ema_long_span": 40, "score_threshold": 6, "min_hold_period": 2, "position_size": 0.2, "stop_loss_atr_mult": 1.5, "take_profit_atr_mult": 3.0 },
+  "KRW-STRIKE": { "ema_long_span": 40, "score_threshold": 6, "min_hold_period": 4, "position_size": 0.4, "stop_loss_atr_mult": 2.5, "take_profit_atr_mult": 3.0 }
+}
